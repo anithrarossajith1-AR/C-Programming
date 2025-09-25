@@ -1,0 +1,16 @@
+#include <stdio.h>
+int add(int a,int b);
+int main()
+{
+    int x,a,b;
+    printf("enter the num: \n ");
+    scanf("%d%d",&a,&b);
+    x=add(a,b);
+    printf("%d",x);
+}
+int add(int x,int y)
+{
+    int c;
+    c=x+y;
+    return c;
+}
